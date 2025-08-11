@@ -1,0 +1,73 @@
+/* src/components/VolunteerGroupCard/VolunteerGroupCard.module.css */
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out, border-color 0.2s ease;
+  border: 2px solid transparent; /* Default transparent border */
+  position: relative; /* For checkmark positioning */
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card.selected {
+  border-color: #6a0dad; /* Purple border when selected */
+  box-shadow: 0 6px 20px rgba(106, 13, 173, 0.2);
+}
+
+.image {
+  width: 80px; /* Size of group logo/image */
+  height: 80px;
+  border-radius: 50%; /* Circular image */
+  object-fit: cover;
+  margin-right: 20px;
+  flex-shrink: 0; /* Prevent image from shrinking */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.info {
+  flex-grow: 1;
+  text-align: left;
+}
+
+.name {
+  font-size: 1.2em;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.location {
+  font-size: 0.95em;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.description {
+  font-size: 0.85em;
+  color: #888;
+  line-height: 1.4;
+}
+
+.checkmark {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #6a0dad;
+  color: white;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.9em;
+  font-weight: bold;
+}

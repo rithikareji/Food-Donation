@@ -1,0 +1,74 @@
+/* src/components/FoodItemCard/FoodItemCard.module.css */
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.image {
+  width: 120px; /* Adjust size as needed */
+  height: 120px;
+  object-fit: cover; /* Ensures image covers area, might crop */
+  border-radius: 8px; /* Slightly rounded corners for image */
+  margin-bottom: 15px;
+}
+
+.name {
+  font-size: 1.3em;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.description {
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.quantityControl {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Space between buttons and quantity */
+  margin-top: 10px; /* Space below name */
+}
+
+.quantityButton {
+  background-color: #6a0dad; /* Purple button */
+  color: white;
+  border: none;
+  border-radius: 50%; /* Circular buttons */
+  width: 35px;
+  height: 35px;
+  font-size: 1.4em; /* Larger font for + and - */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.quantityButton:hover {
+  background-color: #520b8b; /* Darker purple on hover */
+}
+
+.quantity {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #333;
+  min-width: 30px; /* Ensure space for double digits */
+  text-align: center;
+}

@@ -1,0 +1,218 @@
+/* Overall Layout */
+.homePageContainer {
+  display: flex;
+  height: 100vh; /* Full viewport height */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Example font, adjust as needed */
+  color: #333;
+}
+
+/* Left Panel */
+.leftPanel {
+  flex: 1.5; /* Takes more space than right panel */
+  background-color: #f7f7f7; /* Light background behind image */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between; /* Pushes content to top and bottom */
+  padding: 40px 20px;
+  box-sizing: border-box; /* Include padding in element's total width and height */
+  position: relative; /* For absolute positioning of image */
+  overflow: hidden; /* Ensure image doesn't overflow */
+}
+
+.foodImage {
+  width: 100%;
+  height: auto;
+  max-width: 600px; /* Adjust max width as needed */
+  border-radius: 15px; /* Rounded corners for the image */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Soft shadow */
+  object-fit: cover; /* Ensures the image covers the area without distortion */
+  position: absolute; /* Position the image relative to leftPanel */
+  top: 50px; /* Adjust as per screenshot */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1; /* Bring image slightly forward */
+}
+
+.appDescription {
+  text-align: center;
+  margin-top: auto; /* Pushes this section to the bottom */
+  z-index: 2; /* Ensure text is above image if they overlap */
+  background-color: rgba(255, 255, 255, 0.8); /* Slightly transparent background for readability */
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.appName {
+  font-size: 3.5em; /* Larger font for app name */
+  font-weight: bold;
+  color: #6a0dad; /* A purple tone, adjust to match screenshot */
+  margin-bottom: 10px;
+}
+
+.appTagline {
+  font-size: 1.2em;
+  color: #555;
+  line-height: 1.5;
+  max-width: 300px; /* Constrain text width */
+  margin-bottom: 30px;
+}
+
+.getStartedButton {
+  background-color: #6a0dad; /* Purple button, adjust to match screenshot */
+  color: white;
+  padding: 15px 30px;
+  border-radius: 30px; /* Pill-shaped button */
+  text-decoration: none; /* Remove underline for Link */
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: background-color 0.3s ease;
+  border: none; /* Remove default button border */
+  cursor: pointer;
+}
+
+.getStartedButton:hover {
+  background-color: #520b8b; /* Darker purple on hover */
+}
+
+/* Right Panel */
+.rightPanel {
+  flex: 1;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; /* Center content vertically */
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.howItWorksTitle {
+  font-size: 2.2em;
+  font-weight: bold;
+  color: #444;
+  margin-bottom: 50px;
+}
+
+.stepsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 30px; /* Space between steps */
+  margin-bottom: 60px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.stepIconContainer {
+  width: 60px; /* Size of the icon container */
+  height: 60px;
+  border-radius: 50%; /* Circular background for icons */
+  background-color: #e0e0e0; /* Light gray background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0; /* Prevent icon container from shrinking */
+}
+
+.stepIcon {
+  width: 40px; /* Size of the icon inside the container */
+  height: 40px;
+  object-fit: contain;
+}
+
+.stepContent {
+  text-align: left;
+}
+
+.stepNumber {
+  display: block;
+  font-size: 0.9em;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.stepDescription {
+  font-size: 1.1em;
+  color: #333;
+  font-weight: 500;
+}
+
+.authButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Space between login and register buttons */
+  width: 100%;
+  max-width: 300px; /* Max width for buttons */
+}
+
+.loginButton,
+.registerButton {
+  width: 100%;
+  padding: 15px 0;
+  border-radius: 30px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.loginButton {
+  background-color: #6a0dad; /* Purple background */
+  color: white;
+  border: none;
+}
+
+.loginButton:hover {
+  background-color: #520b8b;
+}
+
+.registerButton {
+  background-color: white;
+  color: #6a0dad;
+  border: 2px solid #6a0dad; /* Purple border */
+}
+
+.registerButton:hover {
+  background-color: #f0e6fa; /* Lighter purple background on hover */
+  color: #520b8b;
+  border-color: #520b8b;
+}
+
+/* Basic Responsiveness (adjust as needed) */
+@media (max-width: 768px) {
+  .homePageContainer {
+    flex-direction: column; /* Stack panels vertically on smaller screens */
+    height: auto; /* Allow content to dictate height */
+  }
+
+  .leftPanel, .rightPanel {
+    flex: none; /* Remove flex sizing */
+    width: 100%; /* Take full width */
+    padding: 30px 20px;
+  }
+
+  .foodImage {
+    position: static; /* Remove absolute positioning */
+    transform: none;
+    margin-bottom: 30px; /* Add space below image */
+  }
+
+  .appDescription {
+    margin-top: 0;
+  }
+
+  .howItWorksTitle {
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+
+  .stepsContainer {
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+}

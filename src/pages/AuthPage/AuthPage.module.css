@@ -1,0 +1,185 @@
+.authPageContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5; /* Light gray background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.authBox {
+  background-color: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 100%;
+  max-width: 450px; /* Max width for the auth box */
+}
+
+.authTitle {
+  font-size: 2.2em;
+  font-weight: bold;
+  color: #6a0dad; /* Purple tone */
+  margin-bottom: 10px;
+}
+
+.authTagline {
+  font-size: 1.1em;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.authButtons {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  border-radius: 30px;
+  overflow: hidden; /* Ensures the border-radius applies to children */
+  border: 1px solid #e0e0e0; /* Light border around the switch buttons */
+}
+
+.authButton {
+  flex: 1;
+  padding: 12px 20px;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  background-color: transparent;
+  color: #888;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.authButton.activeButton {
+  background-color: #6a0dad; /* Active button background */
+  color: white;
+}
+
+.authButton:not(.activeButton):hover {
+  background-color: #f7f7f7; /* Hover for inactive buttons */
+}
+
+.formContainer {
+  margin-top: 20px;
+}
+
+.formHeading {
+  font-size: 1.8em;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.authForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Space between form groups */
+}
+
+.formGroup {
+  text-align: left;
+}
+
+.formLabel {
+  display: block;
+  font-size: 0.95em;
+  color: #666;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.formInput {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1em;
+  box-sizing: border-box; /* Include padding in width */
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.formInput:focus {
+  border-color: #6a0dad;
+  box-shadow: 0 0 0 3px rgba(106, 13, 173, 0.2);
+  outline: none;
+}
+
+.submitButton {
+  width: 100%;
+  padding: 15px 0;
+  background-color: #6a0dad;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 20px; /* Space above submit button */
+}
+
+.submitButton:hover {
+  background-color: #520b8b;
+}
+
+.togglePrompt {
+  margin-top: 25px;
+  font-size: 0.95em;
+  color: #666;
+}
+
+.toggleLink {
+  color: #6a0dad;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.toggleLink:hover {
+  color: #520b8b;
+  text-decoration: underline;
+}
+
+.backToHome {
+  margin-top: 30px;
+}
+
+.backLink {
+  color: #6a0dad;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.backLink:hover {
+  color: #520b8b;
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .authBox {
+    padding: 30px 20px;
+    margin: 20px; /* Add some margin on very small screens */
+  }
+
+  .authTitle {
+    font-size: 1.8em;
+  }
+
+  .authTagline {
+    font-size: 1em;
+  }
+
+  .authButton {
+    padding: 10px 15px;
+    font-size: 1em;
+  }
+
+  .formHeading {
+    font-size: 1.5em;
+  }
+}

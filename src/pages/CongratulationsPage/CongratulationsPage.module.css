@@ -1,0 +1,108 @@
+/* src/pages/CongratulationsPage/CongratulationsPage.module.css */
+
+.congratulationsPageContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5; /* Light background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.contentBox {
+  background-color: white;
+  padding: 50px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 100%;
+  max-width: 600px; /* Max width for the content box */
+}
+
+.title {
+  font-size: 2.5em;
+  font-weight: bold;
+  color: #6a0dad; /* Purple tone */
+  margin-bottom: 20px;
+}
+
+.message {
+  font-size: 1.2em;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.qrCodeSection {
+  margin-bottom: 40px;
+}
+
+.qrText {
+  font-size: 1.1em;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.qrCode {
+  width: 180px; /* Size of the QR code image */
+  height: 180px;
+  object-fit: contain;
+  margin: 0 auto 20px auto; /* Center the image */
+  border: 1px solid #eee; /* Subtle border around QR */
+  border-radius: 5px;
+}
+
+.donationId {
+  font-size: 1.1em;
+  color: #333;
+  font-weight: 500;
+}
+
+.donationId strong {
+  color: #6a0dad; /* Highlight the ID */
+  font-weight: bold;
+}
+
+.dashboardButton {
+  padding: 15px 30px;
+  background-color: #6a0dad;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.2em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 20px;
+}
+
+.dashboardButton:hover {
+  background-color: #520b8b;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .contentBox {
+    padding: 30px;
+    margin: 15px;
+  }
+
+  .title {
+    font-size: 2em;
+  }
+
+  .message {
+    font-size: 1em;
+  }
+
+  .qrCode {
+    width: 150px;
+    height: 150px;
+  }
+
+  .dashboardButton {
+    font-size: 1.1em;
+  }
+}

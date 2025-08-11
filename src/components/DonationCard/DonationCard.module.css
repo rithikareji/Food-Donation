@@ -1,0 +1,80 @@
+/* src/components/DonationCard/DonationCard.module.css */
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.9em;
+  font-weight: bold;
+  color: white;
+}
+
+.statusPending {
+  background-color: #ff9800; /* Orange */
+}
+
+.statusAccepted {
+  background-color: #2196f3; /* Blue */
+}
+
+.statusCompleted {
+  background-color: #4CAF50; /* Green */
+}
+
+.date {
+  font-size: 0.85em;
+  color: #888;
+}
+
+.details {
+  margin-bottom: 20px;
+}
+
+.detailItem {
+  font-size: 1em;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+.detailItem strong {
+  color: #333;
+}
+
+.viewStatusButton {
+  background-color: #6a0dad;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 15px;
+  font-size: 0.95em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  align-self: flex-start; /* Align to the left */
+}
+
+.viewStatusButton:hover {
+  background-color: #520b8b;
+}

@@ -1,0 +1,94 @@
+/* src/pages/DonatePage/DonatePage.module.css */
+
+.donatePageContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5; /* Light background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 30px 20px; /* Padding on all sides */
+  box-sizing: border-box;
+}
+
+.pageTitle {
+  font-size: 2.5em;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.foodGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Responsive grid */
+  gap: 25px; /* Space between food cards */
+  width: 100%;
+  max-width: 1000px; /* Max width for the grid */
+  margin-bottom: 50px;
+}
+
+.nextButtonContainer {
+  position: sticky; /* Keeps button at the bottom */
+  bottom: 0;
+  width: 100%;
+  max-width: 1000px; /* Align with grid max-width */
+  background-color: #f0f2f5; /* Match page background */
+  padding: 20px;
+  box-sizing: border-box;
+  box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.05); /* Subtle shadow above button */
+  text-align: center;
+  z-index: 10; /* Ensure button is above other content */
+}
+
+.nextButton {
+  padding: 15px 30px;
+  background-color: #6a0dad; /* Purple button */
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.2em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, opacity 0.3s ease;
+  width: 100%; /* Full width within container */
+  max-width: 350px; /* Max width for the button itself */
+}
+
+.nextButton:hover:not(:disabled) {
+  background-color: #520b8b;
+}
+
+.nextButton:disabled {
+  background-color: #b0b0b0; /* Grey when disabled */
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .pageTitle {
+    font-size: 2em;
+    margin-bottom: 30px;
+  }
+
+  .foodGrid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); /* Smaller cards on mobile */
+    gap: 15px;
+  }
+
+  .nextButtonContainer {
+    padding: 15px;
+  }
+
+  .nextButton {
+    font-size: 1.1em;
+  }
+}
+
+@media (max-width: 480px) {
+  .foodGrid {
+    grid-template-columns: 1fr; /* Single column on very small screens */
+    max-width: 250px; /* Constrain width of single column */
+  }
+}
